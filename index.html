@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width , initial-scale=1.0">
+
+    <title>Iyunga Secondary School</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h2>Iyunga Secondary School</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#message">Message</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <h1>Welcome to Iyunga Secondary School</h1>
+
+        <p>Education, Discipline and Success</p>
+
+        <button onclick="showMessage()">Learn More</button>
+
+    </section>
+
+    <div class="school-name">
+    <img src="image/iyunga.jpg" alt="iyunga secondary school">
+</div>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2>About Our School</h2>
+
+        <p>
+            Iyunga Secondary School is committed to providing
+            quality education to students and developing
+            discipline, knowledge and skills.
+        </p>
+
+    </section>
+
+
+    <!-- ACTIVITIES SECTION -->
+    <section id="activities">
+
+        <h2>School Activities</h2>
+
+        <div class="activities">
+
+            <div class="activity">
+                <h3>Academic</h3>
+
+                <p>
+                    Students participate in different
+                    academic activities.
+                </p>
+            </div>
+
+
+            <div class="activity">
+                <h3>Sports</h3>
+
+                <p>
+                    Students participate in football,
+                    athletics and other sports.
+                </p>
+            </div>
+
+
+            <div class="activity">
+                <h3>Environment</h3>
+
+                <p>
+                    Students participate in tree planting,
+                    cleaning and environmental activities.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: iyungasecondaryschool@gmail.com</p>
+
+        <p>Location: Mbeya, Tanzania</p>
+
+    </section>
+
+    <!-- MESSAGE / FEEDBACK SECTION -->
+
+<section id="message">
+
+    <h2>Send Us a Message</h2>
+
+    <p>
+        You can send us your questions, comments or suggestions.
+    </p>
+
+    <form id="messageForm">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="messageText">Your Message</label>
+        <textarea id="messageText" rows="5"
+            placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Iyunga Secondary School
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
